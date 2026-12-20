@@ -7,6 +7,3 @@ compatibility_flags = ["nodejs_compat"]
 kv_namespaces = [
   { binding = "SUBLINK_KV", id = "54dd379f178d494198ad669117503919" }
 ]
-
-[assets]
-directory = "./public"
